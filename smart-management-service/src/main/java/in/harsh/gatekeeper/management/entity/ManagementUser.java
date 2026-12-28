@@ -6,6 +6,8 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 import org.hibernate.annotations.Fetch;
 
+import java.time.LocalDateTime;
+
 @Entity
 @Getter
 @Setter
@@ -28,4 +30,7 @@ public class ManagementUser {
     private String username ;
     private String passwordHash;
     private boolean enabled ;
+    private LocalDateTime createdAt;
+    private LocalDateTime updatedAt;
+
 }

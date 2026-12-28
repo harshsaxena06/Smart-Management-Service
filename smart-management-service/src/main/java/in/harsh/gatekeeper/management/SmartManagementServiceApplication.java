@@ -9,7 +9,6 @@ public class SmartManagementServiceApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(SmartManagementServiceApplication.class, args);
-		System.out.println("Hello from Console");
 	}
 
 }
